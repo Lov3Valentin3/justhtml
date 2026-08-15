@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fbf8f0" />
+  <meta name="description" content="Begin a magical friendship with a North Pole elf pen pal." />
+  <meta property="og:title" content="North Pole Pen Pals" />
+  <meta property="og:description" content="A magical elf friend is waiting to meet you." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/images/north-pole-workshop.png" />
+  <title>North Pole Pen Pals</title>
+  <script>
+    document.documentElement.className = "js";
+    (function () {
+      var path = window.location.pathname;
+      var isIndexFile = /\/index\.html$/.test(path);
+      // In the Next.js/Vercel deployment, the full app lives at the same
+      // directory's root route. Redirect only explicit index.html requests,
+      // preventing a loop when this file is used by a static host at "/".
+      if (isIndexFile) {
+        var appPath = path.replace(/index\.html$/, "");
+        window.location.replace(appPath + window.location.search + window.location.hash);
+      }
+    })();
+  </script>
+  <style>
+    :root{color-scheme:light;--cream:#fbf8f0;--paper:#fffdf8;--red:#b72834;--green:#174f42;--muted:#64766f;--gold:#d6a94c}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:var(--cream);color:var(--green);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+    .shell{min-height:100vh;display:grid;place-items:center;position:relative;padding:24px;background:linear-gradient(rgba(251,248,240,.82),rgba(251,248,240,.93)),url('/images/north-pole-workshop.png') center/cover no-repeat}
+    .card{width:min(620px,100%);padding:clamp(32px,7vw,64px);border:1px solid rgba(23,79,66,.12);border-radius:28px;background:rgba(255,253,248,.94);box-shadow:0 24px 70px rgba(31,73,60,.16);text-align:center;backdrop-filter:blur(10px)}
+    .mark{width:66px;height:66px;margin:0 auto 20px;border-radius:50% 50% 50% 16px;background:var(--red);color:white;display:grid;place-items:center;font-size:31px;transform:rotate(-5deg)}
+    .kicker{color:var(--red);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    h1{margin:14px 0;font:700 clamp(40px,9vw,64px)/1.02 Georgia,serif;letter-spacing:-.04em}
+    p{max-width:440px;margin:0 auto;color:var(--muted);font:17px/1.65 Georgia,serif}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:28px;padding:15px 24px;border-radius:12px;background:var(--red);box-shadow:0 8px 18px rgba(183,40,52,.22);color:white;text-decoration:none;font-weight:800}
+    .button:hover{background:#8f1f2a;transform:translateY(-2px)}
+    .note{display:block;margin-top:19px;color:var(--muted);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+    .loader{display:none;width:28px;height:28px;margin:24px auto 0;border:3px solid #dcecdf;border-top-color:var(--red);border-radius:50%;animation:spin .8s linear infinite}
+    .js .loader{display:block}
+    .snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+    .snow span{position:absolute;top:-20px;color:white;text-shadow:0 1px 3px #8da69e;animation:fall linear infinite}
+    .snow span:nth-child(1){left:8%;animation-duration:8s}.snow span:nth-child(2){left:24%;animation-duration:11s;animation-delay:-4s}.snow span:nth-child(3){left:43%;animation-duration:9s;animation-delay:-6s}.snow span:nth-child(4){left:67%;animation-duration:12s;animation-delay:-8s}.snow span:nth-child(5){left:88%;animation-duration:10s;animation-delay:-2s}
+    @keyframes spin{to{transform:rotate(360deg)}}@keyframes fall{to{transform:translateY(105vh) rotate(180deg)}}
+    @media(prefers-reduced-motion:reduce){.snow,.loader{display:none}.button{transition:none}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="snow" aria-hidden="true"><span>●</span><span>•</span><span>●</span><span>•</span><span>●</span></div>
+    <section class="card">
+      <div class="mark" aria-hidden="true">✉</div>
+      <div class="kicker">Special delivery from the North Pole</div>
+      <h1>A magical friend is waiting.</h1>
+      <p>Write letters, share stories, and make merry memories with your very own elf pen pal.</p>
+      <a class="button" href="/">Open the North Pole mailbox →</a>
+      <div class="loader" aria-label="Loading the North Pole app"></div>
+      <small class="note">Safe, private, and made for ages 3–12</small>
+      <noscript><p style="margin-top:20px;font-size:14px">JavaScript is turned off. You can still use the button above to open the website.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>
